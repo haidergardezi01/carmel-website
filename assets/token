@@ -1,0 +1,22 @@
+(function() {
+    setTimeout(function() {
+        roxanne_dynamic = {
+            host: 'https://ref.dealerinspire.com',
+            token: 'Nzc5MDUwOTY4Njg1MDI2NTE3Njg1NDg3OTEx',
+            site_id: '11002646',
+            mixpanel: '',
+            enable_events: 'true',
+            version: 'legacy'
+        };
+
+        var code_url = 'https://ref.dealerinspire.com/site/code?enable_events=true&tag=69c398ff22f740c8655c45be0d960d75&version=legacy';
+
+        var roxanneScriptElement = document.createElement('script');
+
+        roxanneScriptElement.src = code_url;
+        roxanneScriptElement.async = true;
+        roxanneScriptElement.version = roxanne_dynamic.version;
+
+        document.head.appendChild(roxanneScriptElement);
+    }, 200);
+})(this);
